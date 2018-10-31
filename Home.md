@@ -3,7 +3,7 @@
 <br/>
 
 
-<h2><a href="https://github.com/soyoungpark9187/BattleGround/wiki/0.-about-BattleGround">About Battleground</a><h2><<br/>
+<h2><a href="https://github.com/soyoungpark9187/BattleGround/wiki/0.-about-BattleGround">About Battleground</a><br/>
 <h2><<a href="https://github.com/soyoungpark9187/BattleGround/wiki/1.-Main-goal-&-Brief-description-of-project">Main goal & Brief dsecription of project</a><h2><<br/>
 <h2><<a href="https://github.com/soyoungpark9187/BattleGround/wiki/2.-Contents">Contents</a><h2><<br/>
 <h2><<a href="https://github.com/soyoungpark9187/BattleGround/wiki/3.-Key-features">Key features</a><h2><<br/>
