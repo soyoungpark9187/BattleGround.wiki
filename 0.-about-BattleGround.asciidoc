@@ -1,2 +1,7 @@
 title
 설명
+
+
+
+
+<h2><a href="https://github.com/soyoungpark9187/BattleGround/wiki/1.-Main-goal-&-Brief-description-of-project">NEXT</a><br/>
