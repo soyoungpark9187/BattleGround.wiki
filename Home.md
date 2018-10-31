@@ -1,9 +1,7 @@
 <h1>Welcome to the <strong>BattleGround</strong> wiki!</h1>
 <h2>Let's play game!</h2>
 <p>Socket</p>
-Application
-GUI example
-Time table
+<br/>
 
 
 <a href="https://github.com/soyoungpark9187/BattleGround/wiki/0.-about-BattleGround">About Battleground</a><br/>
